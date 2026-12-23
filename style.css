@@ -1,0 +1,163 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #101827, #1e293b, #111827);
+    padding: 20px;
+}
+
+/* Calculator Container */
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    background: rgba(30, 41, 59, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.calculator h1 {
+    color: #f8fafc;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: -0.8px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 20px;
+    margin-bottom: 22px;
+    overflow: hidden;
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 14px;
+    color: #f8fafc;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: right;
+    word-break: break-all;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* All Buttons */
+.buttons button {
+    min-height: 58px;
+    border: none;
+    border-radius: 13px;
+    background: #334155;
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover Effect */
+.buttons button:hover {
+    background: #475569;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Click Effect */
+.buttons button:active {
+    transform: scale(0.94);
+}
+
+/* Operators */
+.buttons button:nth-child(4),
+.buttons button:nth-child(8),
+.buttons button:nth-child(12),
+.buttons button:nth-child(18) {
+    background: #2563eb;
+    color: white;
+}
+
+.buttons button:nth-child(4):hover,
+.buttons button:nth-child(8):hover,
+.buttons button:nth-child(12):hover,
+.buttons button:nth-child(18):hover {
+    background: #3b82f6;
+}
+
+/* Special Buttons */
+.buttons button:nth-child(15),
+.buttons button:nth-child(16) {
+    background: #475569;
+    color: #38bdf8;
+}
+
+/* Clear Button */
+.buttons button:nth-child(17) {
+    background: #dc2626;
+    color: white;
+}
+
+.buttons button:nth-child(17):hover {
+    background: #ef4444;
+}
+
+/* Equal Button */
+.buttons button:last-child {
+    grid-column: span 4;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.buttons button:last-child:hover {
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+}
+
+/* Mobile Responsive */
+@media (max-width: 420px) {
+    .calculator {
+        padding: 22px;
+    }
+
+    .calculator h1 {
+        font-size: 22px;
+    }
+
+    .buttons {
+        gap: 9px;
+    }
+
+    .buttons button {
+        min-height: 54px;
+        font-size: 16px;
+    }
+
+    #display {
+        font-size: 27px;
+    }
+}
